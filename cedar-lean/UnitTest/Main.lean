@@ -21,6 +21,7 @@ import UnitTest.Decimal
 import UnitTest.IPAddr
 import UnitTest.Linker
 import UnitTest.PartialSchema
+import UnitTest.ResidualCompiler
 import UnitTest.Proto
 import UnitTest.Wildcard
 import UnitTest.TPE
@@ -36,6 +37,7 @@ def tests :=
   IPAddr.tests ++
   Linker.tests ++
   PartialSchema.tests ++
+  ResidualCompiler.tests ++
   Wildcard.tests ++
   Proto.tests ++
   CedarProto.tests ++

@@ -67,6 +67,15 @@ The existing well-typedness judgment still excludes empty set literals; converti
 TPE residuals and extending the typing and correctness results to all such
 residuals are further steps.
 
+`Cedar.SymCC.compileResidual`, imported from
+`Cedar.SymCC.ResidualCompiler`, compiles residuals directly. Computed values reuse
+the type-directed `Value.symbolize?` encoder, explicit errors produce typed
+`none` terms, and comparisons of computed values use Cedar's value equality.
+The value, error, and computed-comparison cases have semantic and typing proofs
+in `Cedar.Thm.SymCC.ResidualCompiler`. General success and correctness theorems for
+arbitrary residuals remain work in progress; this entry point is not yet connected
+to the authorizer or verifier.
+
 ## Verified properties
 
 Basic authorization theorems ([`Cedar/Thm/Authorization.lean`](Cedar/Thm/Authorization.lean))

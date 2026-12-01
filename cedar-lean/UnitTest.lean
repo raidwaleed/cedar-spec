@@ -21,6 +21,7 @@ import UnitTest.IPAddr
 import UnitTest.Levels
 import UnitTest.Main
 import UnitTest.Proto
+import UnitTest.ResidualCompiler
 import UnitTest.TPE
 import UnitTest.TypedCompiler
 import UnitTest.Run
